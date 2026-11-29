@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Spoons Map</title>
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.css">
+	<script src="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet-global.js" integrity="sha256-nl7XkKmiNbIIlFaAzV6sKcwMkspAqOxnm90ogLJ7Duo=" crossorigin="anonymous"></script>
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@2.0.0-beta.2/dist/MarkerCluster.Default.css">
+	<script src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@2.0.0-beta.2/dist/leaflet.markercluster-global.js"></script>
+
+	<link rel="stylesheet" href="./styles-map.css"></link>
+</head>
+<body>
+	<header class="map-header">
+        <span class="map-header__accent" aria-hidden="true"></span>
+        <div class="map-header__content">
+            <h1 class="map-header__title">Spoons Map</h1>
+            <p class="map-header__tagline">Tracking my silly side quest</p>
+            <nav class="map-header__nav" aria-label="Site links">
+                <a href="/about">About</a>
+                <a href="/data">Data</a>
+            </nav>
+        </div>
+    </header>
+
+	<div id="map"></div>
+
+	<aside id="detail-pane" class="detail-pane" aria-hidden="true">
+		<div class="detail-pane__bar"></div>
+		<div class="detail-pane__header">
+			<h2 id="pane-title" class="detail-pane__title"></h2>
+			<button id="pane-close" class="detail-pane__close" type="button" aria-label="Close details">&times;</button>
+		</div>
+		<div id="pane-body" class="detail-pane__body">
+			<div class="info-cards">
+			</div>
+		</div>
+	</aside>
+
+	<script type="module" src="./script.js"></script>
+</body>
+</html>

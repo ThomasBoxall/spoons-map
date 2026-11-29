@@ -1,0 +1,49 @@
+{
+    "updated": "2026-11-29",
+    "visited":[
+        {
+            "venueRef": 2042,
+            "date": "2026-11-19",
+            "trip": "cdf-nov26"
+        },
+        {
+            "venueRef": 754,
+            "date": "2026-11-19",
+            "trip": "cdf-nov26"
+        },
+        {
+            "venueRef": 1749,
+            "date": "2026-11-19",
+            "trip": "cdf-nov26"
+        },
+        {
+            "venueRef": 5361,
+            "date": "2026-11-19",
+            "trip": "cdf-nov26"
+        },
+        {
+            "venueRef": 750,
+            "date": "2026-11-20",
+            "trip": "cdf-nov26"
+        },
+        {
+            "venueRef": 6428,
+            "date": "2026-11-19",
+            "trip": "cdf-nov26"
+        },
+        {
+            "venueRef": 207,
+            "date": "2026-11-19",
+            "trip": "cdf-nov26"
+        }
+    ],
+    "trips":[
+        {
+            "id": "cdf-nov26",
+            "dateFrom": "2026-11-19",
+            "dateTo": "2026-11-20",
+            "location": "Cardiff",
+            "description": "A side-quest to use up annual leave, see a city I'd never seen before and visit as many Spoons' as possible in one day."
+        }
+    ]
+}
