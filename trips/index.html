@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Trips | Spoons Map</title>
+	<link rel="icon" type="image/x-icon" href="favicon.svg">
+
+	<link rel="stylesheet" href="/styles-page.css"></link>
+</head>
+<body>
+	<header class="page-header">
+        <span class="page-header__accent" aria-hidden="true"></span>
+        <div class="page-header__content">
+            <h1 class="page-header__title">Trips</h1>
+            <p class="page-header__tagline">Specific Side Quests</p>
+            <nav class="page-header__nav" aria-label="Site links">
+                <a href="/">Map</a>
+                <a href="/about">About</a>
+                <a href="/stats">Stats</a>
+                <a href="/trips">Trips</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-card">
+        <section class="page-card__section">
+			<h2>All Trips</h2>
+			<div id="trips-list" class="trips-list">
+				<p class="status-msg">Loading trips...</p>
+			</div>
+		</section>
+    </main>
+
+	<script type="module" src="./script.js"></script>
+</body>
+</html>

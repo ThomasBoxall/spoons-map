@@ -2,71 +2,71 @@
 
 @import '/styles-global.css';
 
-.page-header{
-    display: flex;
-    align-items: stretch;
-    gap: 12px;
-    padding: 12px 18px;
-    background: rgba(20, 20, 23, 0.9);
-    backdrop-filter: blur(8px);
-    border: 1px solid var(--surface-border);
-    border-radius: 6px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-    margin: 16px;
+.page-header {
+	display: flex;
+	align-items: stretch;
+	gap: 12px;
+	padding: 12px 18px;
+	background: rgba(20, 20, 23, 0.9);
+	backdrop-filter: blur(8px);
+	border: 1px solid var(--surface-border);
+	border-radius: 6px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+	margin: 16px;
 }
 
-.page-header__accent{
-    width: 4px;
-    border-radius: 2px;
-    background: var(--brand-gradient);
-    flex-shrink: 0;
+.page-header__accent {
+	width: 4px;
+	border-radius: 2px;
+	background: var(--brand-gradient);
+	flex-shrink: 0;
 }
 
 .page-header__content {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	min-width: 0;
 }
 
 .page-header__title {
-    margin: 0;
-    font-size: 1rem;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-    line-height: 1.25;
+	margin: 0;
+	font-size: 1rem;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	line-height: 1.25;
 }
 
 .page-header__tagline {
-    margin: 0;
-    font-size: 0.8125rem;
-    color: var(--text-muted);
-    line-height: 1.35;
+	margin: 0;
+	font-size: 0.8125rem;
+	color: var(--text-muted);
+	line-height: 1.35;
 }
 
 .page-header__nav {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-    margin-top: 2px;
-    font-size: 0.8125rem;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-top: 2px;
+	font-size: 0.8125rem;
 }
 
 a {
-    color: var(--text-primary);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-    padding-bottom: 1px;
-    transition: border-color 0.15s ease, color 0.15s ease;
+	color: var(--text-primary);
+	text-decoration: none;
+	border-bottom: 1px solid transparent;
+	padding-bottom: 1px;
+	transition: border-color 0.15s ease, color 0.15s ease;
 }
 
 a:hover,
 a:focus-visible {
-    border-bottom-color: rgba(252, 176, 69, 0.85);
+	border-bottom-color: rgba(252, 176, 69, 0.85);
 }
 
-.page-content {
+.page-card {
 	max-width: 80%;
 	margin: 16px auto;
 	padding: 18px 20px;
@@ -77,13 +77,13 @@ a:focus-visible {
 	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
-.page-section + .page-section {
+.page-card__section + .page-card__section {
 	margin-top: 24px;
 	padding-top: 20px;
 	border-top: 1px solid var(--surface-border);
 }
 
-.page-content h2 {
+.page-card__section h2 {
 	position: relative;
 	display: inline-block;
 	margin: 0 0 10px;
@@ -94,7 +94,7 @@ a:focus-visible {
 	line-height: 1.25;
 }
 
-.page-content h2::after {
+.page-card__section h2::after {
 	content: "";
 	position: absolute;
 	left: 0;
@@ -105,21 +105,109 @@ a:focus-visible {
 	background: var(--brand-gradient);
 }
 
-.page-content p {
+.page-card__section p {
 	margin: 0;
 	font-size: 0.9rem;
 	line-height: 1.55;
 	color: #d4d4d8;
 }
 
-.page-content p + p {
+.page-card__section p + p {
 	margin-top: 8px;
+}
+
+.section-subheading {
+	margin: 20px 0 10px;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--text-muted);
+}
+
+
+/* TRIP LIST */
+.trips-list {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.trip-card {
+	position: relative;
+	padding: 14px 16px 14px 18px;
+	background: rgba(255, 255, 255, 0.03);
+	border: 1px solid var(--surface-border);
+	border-radius: 6px;
+	overflow: hidden;
+}
+
+.trip-card::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	width: 3px;
+	background: var(--brand-gradient);
+}
+
+.trip-card__top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 8px 16px;
+}
+
+.trip-card__location {
+	margin: 0;
+	font-size: 1.05rem;
+	font-weight: 600;
+}
+
+.trip-card__dates {
+	font-size: 0.8125rem;
+	color: var(--text-muted);
+}
+
+.trip-card__submeta {
+	margin: 6px 0 0;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--text-muted);
+}
+
+.trip-card__desc {
+	margin: 10px 0 0;
+	font-size: 0.9rem;
+	line-height: 1.55;
+	color: #d4d4d8;
+}
+
+.trip-card__details {
+	margin: 10px 0 0;
+	font-size: 0.9rem;
+	line-height: 1.55;
+	color: #d4d4d8;
+}
+
+.trip-card__details ul{
+	margin: 0px;
+}
+
+.status-msg {
+	margin: 0;
+	font-size: 0.9rem;
+	color: var(--text-muted);
 }
 
 /* MOBILE RESPONSIVITY */
 @media (max-width: 640px) {
-    .page-content{
-        max-width: 100%;
-        margin: 16px;
-    }
+	.page-card__section {
+		max-width: 100%;
+		margin: 16px;
+	}
 }
