@@ -206,6 +206,10 @@ a:focus-visible {
 
 /* MOBILE RESPONSIVITY */
 @media (max-width: 640px) {
+	.page-card{
+		max-width: 100%;
+		margin: 16px;
+	}
 	.page-card__section {
 		max-width: 100%;
 		margin: 16px;
