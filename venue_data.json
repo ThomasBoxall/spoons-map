@@ -12195,6 +12195,21 @@
                 "county": "Fife",
                 "postcode": "KY16 9UZ"
             }
+        },
+        {
+            "venueRef": 99999901,
+            "name": "The Capitol",
+            "status": "closed",
+            "lat": 51.43915741,
+            "long": -0.05476491,
+            "addr": {
+                "line1": "11-21 London Rd",
+                "line2": null,
+                "line3": null,
+                "town": null,
+                "county": "London",
+                "postcode": "SE23 3TW"
+            }
         }
     ]
 }
